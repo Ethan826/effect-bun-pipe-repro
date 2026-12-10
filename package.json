@@ -1,0 +1,1 @@
+{ "name": "jsc-pipe-repro", "private": true, "type": "module", "dependencies": { "effect": "4.2.0" } }
