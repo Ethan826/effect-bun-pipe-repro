@@ -1,0 +1,9 @@
+{
+  "name": "restate-cancel-before-call-id",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@restatedev/restate-sdk": "1.18.4",
+    "@restatedev/restate-server": "1.8.1"
+  }
+}
