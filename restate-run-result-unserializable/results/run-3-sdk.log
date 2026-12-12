@@ -1,0 +1,52 @@
+[restate][2026-12-12T19:01:18.701Z] INFO: Restate SDK started listening on 20002...
+[restate][2026-12-12T19:01:18.705Z] WARN: Accepting requests without validating request signatures; handler access must be restricted
+[restate][2026-12-12T19:01:20.226Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] INFO: Starting invocation.
+[restate][2026-12-12T19:01:20.230Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] WARN: Error when processing a Restate context operation.
+ TypeError: Do not know how to serialize a BigInt
+    at JSON.stringify (<anonymous>)
+    at JsonSerde.serialize (file://<repro>/node_modules/@restatedev/restate-sdk-core/dist/serde_api.js:72:41)
+    at doRun (file://<repro>/node_modules/@restatedev/restate-sdk/dist/context_impl.js:286:37)
+[restate][2026-12-12T19:01:20.524Z][Repro/control][inv_133uF4dOMycB2RQra5JBaDUUZFW38sZahx] INFO: Starting invocation.
+[restate][2026-12-12T19:01:20.547Z][Repro/control][inv_133uF4dOMycB2RQra5JBaDUUZFW38sZahx] WARN: Error when processing a Restate context operation.
+ Error: force one retry so the run is replayed
+    at Object.control (file://<repro>/serve.mjs:42:22)
+    at async HandlerWrapper.invoke (file://<repro>/node_modules/@restatedev/restate-sdk/dist/types/rpc.js:141:15)
+    at async file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:222:18
+    at async startUserHandler (file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:220:2)
+    at async RestateInvokeResponse.process (file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:185:4)
+[restate][2026-12-12T19:01:20.670Z][Repro/shape][inv_15HgtUmxyHm02BgdwrS8DDLJeATxNmSyAy] INFO: Starting invocation.
+[restate][2026-12-12T19:01:20.679Z][Repro/shape][inv_15HgtUmxyHm02BgdwrS8DDLJeATxNmSyAy] WARN: Error when processing a Restate context operation.
+ Error: force one retry so the run is replayed
+    at Object.shape (file://<repro>/serve.mjs:77:22)
+    at async HandlerWrapper.invoke (file://<repro>/node_modules/@restatedev/restate-sdk/dist/types/rpc.js:141:15)
+    at async file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:222:18
+    at async startUserHandler (file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:220:2)
+    at async RestateInvokeResponse.process (file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:185:4)
+[restate][2026-12-12T19:01:20.860Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:20.861Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] WARN: Error when processing a Restate context operation.
+ TypeError: Do not know how to serialize a BigInt
+    at JSON.stringify (<anonymous>)
+    at JsonSerde.serialize (file://<repro>/node_modules/@restatedev/restate-sdk-core/dist/serde_api.js:72:41)
+    at doRun (file://<repro>/node_modules/@restatedev/restate-sdk/dist/context_impl.js:286:37)
+[restate][2026-12-12T19:01:21.163Z][Repro/control][inv_133uF4dOMycB2RQra5JBaDUUZFW38sZahx] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:21.165Z][Repro/control][inv_133uF4dOMycB2RQra5JBaDUUZFW38sZahx] INFO: Invocation completed successfully.
+[restate][2026-12-12T19:01:21.286Z][Repro/shape][inv_15HgtUmxyHm02BgdwrS8DDLJeATxNmSyAy] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:21.287Z][Repro/shape][inv_15HgtUmxyHm02BgdwrS8DDLJeATxNmSyAy] INFO: Invocation completed successfully.
+[restate][2026-12-12T19:01:21.877Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:21.877Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] WARN: Error when processing a Restate context operation.
+ TypeError: Do not know how to serialize a BigInt
+    at JSON.stringify (<anonymous>)
+    at JsonSerde.serialize (file://<repro>/node_modules/@restatedev/restate-sdk-core/dist/serde_api.js:72:41)
+    at doRun (file://<repro>/node_modules/@restatedev/restate-sdk/dist/context_impl.js:286:37)
+[restate][2026-12-12T19:01:25.020Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:25.021Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] WARN: Error when processing a Restate context operation.
+ TypeError: Do not know how to serialize a BigInt
+    at JSON.stringify (<anonymous>)
+    at JsonSerde.serialize (file://<repro>/node_modules/@restatedev/restate-sdk-core/dist/serde_api.js:72:41)
+    at doRun (file://<repro>/node_modules/@restatedev/restate-sdk/dist/context_impl.js:286:37)
+[restate][2026-12-12T19:01:30.015Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:30.017Z][Repro/bigint][inv_1lvKLiaGQVXK4tr1cp1doupYx2Fk80PFrI] WARN: Error when processing a Restate context operation.
+ TypeError: Do not know how to serialize a BigInt
+    at JSON.stringify (<anonymous>)
+    at JsonSerde.serialize (file://<repro>/node_modules/@restatedev/restate-sdk-core/dist/serde_api.js:72:41)
+    at doRun (file://<repro>/node_modules/@restatedev/restate-sdk/dist/context_impl.js:286:37)

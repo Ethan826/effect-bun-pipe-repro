@@ -1,0 +1,13 @@
+== kill; restate-server 1.8.1; restate-sdk 1.18.4; node v26.6.0; Darwin 25.5.0 arm64; started 2026-12-12T19:00:44Z
+2026-12-12T19:00:45.208Z parent inv_1kDZmeYw6P5h12V5Is99gXrBZgdEdV6vMs started (mode kill, children sleep 8000 ms)
+2026-12-12T19:00:45.311Z both children started
+2026-12-12T19:00:45.826Z PATCH /invocations/inv_1kDZmeYw6P5h12V5Is99gXrBZgdEdV6vMs/kill -> HTTP 200
+parent journal: 0:Command: Input, 1:Command: OneWayCall, 2:Notification: CallInvocationId, 3:Command: Call, 4:Notification: CallInvocationId
+row (parent) {"id":"inv_1kDZmeYw6P5h12V5Is99gXrBZgdEdV6vMs","target":"Parent/start","status":"completed","pinned_service_protocol_version":7,"completion_result":"failure","completion_failure":"[409] killed"}
+row (child via Command: OneWayCall) {"id":"inv_1ib791tkubjL3pkW1vvGowzr6uFyH8kVUd","target":"Child/wait","status":"completed","invoked_by_id":"inv_1kDZmeYw6P5h12V5Is99gXrBZgdEdV6vMs","pinned_service_protocol_version":7,"completion_result":"failure","completion_failure":"[409] killed"}
+row (child via Command: Call) {"id":"inv_1ajE9b7pE0pm6OBygW1NGphzOMpaRZIXGp","target":"Child/wait","status":"completed","invoked_by_id":"inv_1kDZmeYw6P5h12V5Is99gXrBZgdEdV6vMs","pinned_service_protocol_version":7,"completion_result":"failure","completion_failure":"[409] killed"}
+effects: ["start kill-mxks5o87-send","start kill-mxks5o87-call"]
+SUMMARY mode=kill
+  parent:                 completed/failure/[409] killed
+  one-way send child:     completed/failure/[409] killed; ran to its end: false
+  request-response child: completed/failure/[409] killed; ran to its end: false

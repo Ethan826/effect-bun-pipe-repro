@@ -1,0 +1,13 @@
+== cancel; restate-server 1.8.1; restate-sdk 1.18.4; node v26.6.0; Darwin 25.5.0 arm64; started 2026-12-12T19:01:18Z
+2026-12-12T19:01:19.538Z parent inv_197eoPvbIkig28tmhUjVY3eGDVow4vy2Yk started (mode cancel, children sleep 8000 ms)
+2026-12-12T19:01:19.644Z both children started
+2026-12-12T19:01:20.161Z PATCH /invocations/inv_197eoPvbIkig28tmhUjVY3eGDVow4vy2Yk/cancel -> HTTP 202
+parent journal: 0:Command: Input, 1:Command: OneWayCall, 2:Notification: CallInvocationId, 3:Command: Call, 4:Notification: CallInvocationId, 5:Notification: Signal, 6:Command: SendSignal, 7:Command: Output
+row (parent) {"id":"inv_197eoPvbIkig28tmhUjVY3eGDVow4vy2Yk","target":"Parent/start","status":"completed","pinned_service_protocol_version":7,"completion_result":"failure","completion_failure":"[409] Cancelled"}
+row (child via Command: OneWayCall) {"id":"inv_1lmoBbEF22HX65MKTMDqVexsH0nH3338Nb","target":"Child/wait","status":"completed","invoked_by_id":"inv_197eoPvbIkig28tmhUjVY3eGDVow4vy2Yk","pinned_service_protocol_version":7,"completion_result":"success"}
+row (child via Command: Call) {"id":"inv_1k7vkoeeGhnn4SCDaYvllXOV0hEFGC9Mpr","target":"Child/wait","status":"completed","invoked_by_id":"inv_197eoPvbIkig28tmhUjVY3eGDVow4vy2Yk","pinned_service_protocol_version":7,"completion_result":"failure","completion_failure":"[409] Cancelled"}
+effects: ["start cancel-mxks6en8-send","start cancel-mxks6en8-call","end cancel-mxks6en8-send"]
+SUMMARY mode=cancel
+  parent:                 completed/failure/[409] Cancelled
+  one-way send child:     completed/success/-; ran to its end: true
+  request-response child: completed/failure/[409] Cancelled; ran to its end: false

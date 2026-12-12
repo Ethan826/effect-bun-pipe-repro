@@ -1,0 +1,16 @@
+[restate][2026-12-12T19:00:32.373Z] INFO: Restate SDK started listening on 20022...
+[restate][2026-12-12T19:00:32.373Z] WARN: Accepting requests without validating request signatures; handler access must be restricted
+[restate][2026-12-12T19:00:33.497Z][Big/run][inv_1fLQNXIvD2f646qjDHQmc5eBtqetyWsjey] INFO: Starting invocation.
+[restate][2026-12-12T19:00:33.514Z][Big/run][inv_1fLQNXIvD2f646qjDHQmc5eBtqetyWsjey] INFO: Invocation completed successfully.
+[restate][2026-12-12T19:00:33.773Z][Big/run][inv_14F2TiOpuqnq2s6NMLMonik4BcvZBMUqsH] INFO: Starting invocation.
+[restate][2026-12-12T19:00:33.797Z][Big/run][inv_14F2TiOpuqnq2s6NMLMonik4BcvZBMUqsH] INFO: Invocation completed successfully.
+[restate][2026-12-12T19:00:37.570Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Starting invocation.
+[restate][2026-12-12T19:00:37.586Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Invocation suspended
+[restate][2026-12-12T19:00:38.201Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Replaying invocation.
+[restate][2026-12-12T19:00:38.207Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Invocation suspended
+[restate][2026-12-12T19:00:39.432Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Replaying invocation.
+[restate][2026-12-12T19:00:39.445Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Invocation suspended
+[restate][2026-12-12T19:00:43.055Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Replaying invocation.
+[restate][2026-12-12T19:00:43.081Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Invocation suspended
+[restate][2026-12-12T19:00:48.038Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Replaying invocation.
+[restate][2026-12-12T19:00:48.053Z][Big/run][inv_12JCFt7hfI925mHQU3Ncia6HGHovOCudQX] INFO: Invocation suspended

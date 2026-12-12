@@ -1,0 +1,8 @@
+== retention; restate-server 1.8.1; restate-sdk 1.18.4; node v26.6.0; Darwin 25.5.0 arm64; started 2026-12-12T19:02:25Z
+service Once: idempotency_retention 3s, journal_retention 3s
+cleanup interval: server default
+2026-12-12T19:02:25.793Z first call: HTTP 200 {"tag":"once-mxks7tyd","ranAt":"2026-12-12T19:02:25.728Z"} id inv_1as8A5p7nxqm6ksstgHfbITCwTruqybwbU; handler runs so far 1
+2026-12-12T19:02:33.808Z reissue 8 s after the first completed: HTTP 200 {"tag":"once-mxks7tyd","ranAt":"2026-12-12T19:02:25.728Z"} id inv_1as8A5p7nxqm6ksstgHfbITCwTruqybwbU; handler ran again: false
+2026-12-12T19:02:45.806Z reissue 20 s after the first completed: HTTP 200 {"tag":"once-mxks7tyd","ranAt":"2026-12-12T19:02:25.728Z"} id inv_1as8A5p7nxqm6ksstgHfbITCwTruqybwbU; handler ran again: false
+row {"id":"inv_1as8A5p7nxqm6ksstgHfbITCwTruqybwbU","status":"completed","idempotency_key":"key-once-mxks7tyd","completed_at":"2026-12-12T19:02:25.757Z","completion_retention":"PT3S"}
+SUMMARY cleanup=default retention=3s handler runs 1; reissue at +8 s ran again: false; at +20 s ran again: false

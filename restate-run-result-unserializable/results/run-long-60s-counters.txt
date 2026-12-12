@@ -1,0 +1,22 @@
+attempt bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE n=1
+effect bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE
+attempt control inv_14J6V4LN1LLY63791Kr211Lt8tBfUf5xeB n=1
+effect control inv_14J6V4LN1LLY63791Kr211Lt8tBfUf5xeB
+attempt shape inv_1lrAcz4aeVGz3fdG8O7ixmgEZRgIDDXWtn n=1
+effect shape inv_1lrAcz4aeVGz3fdG8O7ixmgEZRgIDDXWtn
+observed shape inv_1lrAcz4aeVGz3fdG8O7ixmgEZRgIDDXWtn n=1 map=Object:{} isMap=false get(a)=no get() | date=string:"2026-01-02T03:04:05.000Z" isDate=false | point=Object:{"x":1,"y":2} isPoint=false sum()=no sum()
+attempt bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE n=2
+effect bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE
+attempt control inv_14J6V4LN1LLY63791Kr211Lt8tBfUf5xeB n=2
+attempt shape inv_1lrAcz4aeVGz3fdG8O7ixmgEZRgIDDXWtn n=2
+observed shape inv_1lrAcz4aeVGz3fdG8O7ixmgEZRgIDDXWtn n=2 map=Object:{} isMap=false get(a)=no get() | date=string:"2026-01-02T03:04:05.000Z" isDate=false | point=Object:{"x":1,"y":2} isPoint=false sum()=no sum()
+attempt bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE n=3
+effect bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE
+attempt bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE n=4
+effect bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE
+attempt bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE n=5
+effect bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE
+attempt bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE n=6
+effect bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE
+attempt bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE n=7
+effect bigint inv_13VIQlBsICPO3VC0jnfHafs4XHi3iLAPTE

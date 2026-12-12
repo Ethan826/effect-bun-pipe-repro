@@ -1,0 +1,15 @@
+server: restate-server 1.8.1; sdk: 1.18.4; node v26.6.0; Darwin 25.5.0; limit: default; started 2026-12-12T19:02:20Z
+under bytes=65536 inv_16ktRqPxCCZU4ERlDGyOPwpc20qJKHLsna: effects=1 attempts=1 retry_count=null status=completed result=success killed=-
+  last_failure:  -
+  completion_failure: -
+  journal: 0 Command: Input | 1 Command: Run effect | 2 Notification: Run | 3 Command: Output
+over bytes=34603008 inv_1cjjmmJSFv5K7l7xCLtDnr7EMVOscGhM7A: effects=6 attempts=6 retry_count=2 status=backing-off>ready result=- killed=200
+  last_failure: RT0003 [500 Internal] message encoding error: hit message size limit: 34603017 >= 33816576
+  completion_failure: -
+  journal: 0 Command: Input | 1 Command: Run effect
+== counter file (sorted, counted)
+   1 effect inv_16ktRqPxCCZU4ERlDGyOPwpc20qJKHLsna
+   6 effect inv_1cjjmmJSFv5K7l7xCLtDnr7EMVOscGhM7A
+   1 end inv_16ktRqPxCCZU4ERlDGyOPwpc20qJKHLsna
+   1 start inv_16ktRqPxCCZU4ERlDGyOPwpc20qJKHLsna
+   6 start inv_1cjjmmJSFv5K7l7xCLtDnr7EMVOscGhM7A

@@ -1,0 +1,22 @@
+server: restate-server 1.8.1; sdk: 1.18.4; node v26.6.0; Darwin 25.5.0; limit: 1MiB; started 2026-12-12T19:00:59Z
+under bytes=65536 inv_1dIZVQNR8OHT7gNF3iVkZkj0OOI2odOh7G: effects=1 attempts=1 retry_count=null status=completed result=success killed=-
+  last_failure:  -
+  completion_failure: -
+  journal: 0 Command: Input | 1 Command: Run effect | 2 Notification: Run | 3 Command: Output
+between bytes=1258291 inv_15hx5A1Il2BB3WCB893PPv0SdopyjlNU8S: effects=1 attempts=1 retry_count=null status=completed result=success killed=-
+  last_failure:  -
+  completion_failure: -
+  journal: 0 Command: Input | 1 Command: Run effect | 2 Notification: Run | 3 Command: Output
+over bytes=1572864 inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah: effects=6 attempts=6 retry_count=2 status=backing-off>ready result=- killed=200
+  last_failure: RT0003 [500 Internal] message encoding error: hit message size limit: 1572872 >= 1310720
+  completion_failure: -
+  journal: 0 Command: Input | 1 Command: Run effect
+== counter file (sorted, counted)
+   1 effect inv_15hx5A1Il2BB3WCB893PPv0SdopyjlNU8S
+   1 effect inv_1dIZVQNR8OHT7gNF3iVkZkj0OOI2odOh7G
+   6 effect inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah
+   1 end inv_15hx5A1Il2BB3WCB893PPv0SdopyjlNU8S
+   1 end inv_1dIZVQNR8OHT7gNF3iVkZkj0OOI2odOh7G
+   1 start inv_15hx5A1Il2BB3WCB893PPv0SdopyjlNU8S
+   1 start inv_1dIZVQNR8OHT7gNF3iVkZkj0OOI2odOh7G
+   6 start inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah

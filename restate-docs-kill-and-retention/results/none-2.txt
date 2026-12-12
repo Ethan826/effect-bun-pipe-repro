@@ -1,0 +1,12 @@
+== none; restate-server 1.8.1; restate-sdk 1.18.4; node v26.6.0; Darwin 25.5.0 arm64; started 2026-12-12T19:02:06Z
+2026-12-12T19:02:07.178Z parent inv_1aAq24t7q2lT5pIRrvo5PR1yvL7qeUe4f4 started (mode none, children sleep 8000 ms)
+2026-12-12T19:02:07.281Z both children started
+parent journal: 0:Command: Input, 1:Command: OneWayCall, 2:Notification: CallInvocationId, 3:Command: Call, 4:Notification: CallInvocationId, 5:Notification: Call, 6:Command: Output
+row (parent) {"id":"inv_1aAq24t7q2lT5pIRrvo5PR1yvL7qeUe4f4","target":"Parent/start","status":"completed","pinned_service_protocol_version":7,"completion_result":"success"}
+row (child via Command: OneWayCall) {"id":"inv_1f20zGbNsAk423Yl2sLiIhcQWr6c2Dz6s9","target":"Child/wait","status":"completed","invoked_by_id":"inv_1aAq24t7q2lT5pIRrvo5PR1yvL7qeUe4f4","pinned_service_protocol_version":7,"completion_result":"success"}
+row (child via Command: Call) {"id":"inv_1bNsHFuVD0Bn5nDoWCxMq6lUbHJIVR99qF","target":"Child/wait","status":"completed","invoked_by_id":"inv_1aAq24t7q2lT5pIRrvo5PR1yvL7qeUe4f4","pinned_service_protocol_version":7,"completion_result":"success"}
+effects: ["start none-mxks7fcj-call","start none-mxks7fcj-send","end none-mxks7fcj-send","end none-mxks7fcj-call"]
+SUMMARY mode=none
+  parent:                 completed/success/-
+  one-way send child:     completed/success/-; ran to its end: true
+  request-response child: completed/success/-; ran to its end: true

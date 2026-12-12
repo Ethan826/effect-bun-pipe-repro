@@ -1,0 +1,12 @@
+== none; restate-server 1.8.1; restate-sdk 1.18.4; node v26.6.0; Darwin 25.5.0 arm64; started 2026-12-12T19:01:49Z
+2026-12-12T19:01:50.488Z parent inv_113EPjYltrL91blwpW8xcQjMpbwU5fsAMx started (mode none, children sleep 8000 ms)
+2026-12-12T19:01:50.594Z both children started
+parent journal: 0:Command: Input, 1:Command: OneWayCall, 2:Notification: CallInvocationId, 3:Command: Call, 4:Notification: CallInvocationId, 5:Notification: Call, 6:Command: Output
+row (parent) {"id":"inv_113EPjYltrL91blwpW8xcQjMpbwU5fsAMx","target":"Parent/start","status":"completed","pinned_service_protocol_version":7,"completion_result":"success"}
+row (child via Command: OneWayCall) {"id":"inv_170RcMiTdW2k7mzm7SAqiBKEJDFpwLUFXz","target":"Child/wait","status":"completed","invoked_by_id":"inv_113EPjYltrL91blwpW8xcQjMpbwU5fsAMx","pinned_service_protocol_version":7,"completion_result":"success"}
+row (child via Command: Call) {"id":"inv_12nhiYUch0zi7jXCAUKqbbGGxbhpkXPhe1","target":"Child/wait","status":"completed","invoked_by_id":"inv_113EPjYltrL91blwpW8xcQjMpbwU5fsAMx","pinned_service_protocol_version":7,"completion_result":"success"}
+effects: ["start none-mxks72kf-send","start none-mxks72kf-call","end none-mxks72kf-send","end none-mxks72kf-call"]
+SUMMARY mode=none
+  parent:                 completed/success/-
+  one-way send child:     completed/success/-; ran to its end: true
+  request-response child: completed/success/-; ran to its end: true

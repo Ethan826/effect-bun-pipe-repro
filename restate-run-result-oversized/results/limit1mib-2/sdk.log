@@ -1,0 +1,18 @@
+[restate][2026-12-12T19:00:58.273Z] INFO: Restate SDK started listening on 20022...
+[restate][2026-12-12T19:00:58.279Z] WARN: Accepting requests without validating request signatures; handler access must be restricted
+[restate][2026-12-12T19:00:59.857Z][Big/run][inv_1dIZVQNR8OHT7gNF3iVkZkj0OOI2odOh7G] INFO: Starting invocation.
+[restate][2026-12-12T19:00:59.883Z][Big/run][inv_1dIZVQNR8OHT7gNF3iVkZkj0OOI2odOh7G] INFO: Invocation completed successfully.
+[restate][2026-12-12T19:01:00.181Z][Big/run][inv_15hx5A1Il2BB3WCB893PPv0SdopyjlNU8S] INFO: Starting invocation.
+[restate][2026-12-12T19:01:00.219Z][Big/run][inv_15hx5A1Il2BB3WCB893PPv0SdopyjlNU8S] INFO: Invocation completed successfully.
+[restate][2026-12-12T19:01:00.644Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Starting invocation.
+[restate][2026-12-12T19:01:00.652Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Invocation suspended
+[restate][2026-12-12T19:01:01.208Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:01.231Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Invocation suspended
+[restate][2026-12-12T19:01:02.303Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:02.317Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Invocation suspended
+[restate][2026-12-12T19:01:05.018Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:05.033Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Invocation suspended
+[restate][2026-12-12T19:01:10.082Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:10.112Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Invocation suspended
+[restate][2026-12-12T19:01:19.044Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Replaying invocation.
+[restate][2026-12-12T19:01:19.071Z][Big/run][inv_1gGYRCMfO9Cg49OYcw6bmhUfUFZWDRl0Ah] INFO: Invocation suspended

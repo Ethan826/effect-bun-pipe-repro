@@ -1,0 +1,52 @@
+sdk 1.18.4; server: restate-server 1.8.1; node v26.6.0; Darwin arm64; started 2026-12-12T19:00:43Z
+sent bigint inv_19nOhyrpI1076ccVVFrrngHvuhlgJc6Br5
+sent control inv_1aV8FDSFirS81Y3wg5GoA2gLFdFTjasuXc
+sent shape inv_13DbvhIM3LQ84R8cza5rif2X6wSM3ij8Jd
+
+== timeline, printed when a handler changes (status/retry_count/effects), polled every 200 ms for 15000 ms
+t=0.2 bigint backing-off/1/1
+t=0.2 control backing-off/1/1
+t=0.2 shape backing-off/1/1
+t=0.5 bigint backing-off/2/2
+t=0.5 control completed/-/1
+t=0.5 shape completed/-/1
+t=1.9 bigint ready/-/3
+t=4.5 bigint ready/-/4
+t=9.5 bigint ready/-/5
+
+== final state before cleanup
+-- bigint inv_19nOhyrpI1076ccVVFrrngHvuhlgJc6Br5
+status=ready completion_result=-
+max retry_count seen=2
+last failure seen={"last_failure":"[500 Internal] Do not know how to serialize a BigInt\nTypeError: Do not know how to serialize a BigInt\n    at JSON.stringify (<anonymous>)\n    at JsonSerde.serialize (file://<repro>/node_modules/@restatedev/restate-sdk-core/dist/serde_api.js:72:41)\n    at doRun (file://<repro>/node_modules/@restatedev/restate-sdk/dist/context_impl.js:286:37)","code":"RT0007","command":""}
+journal: 0:Command: Input, 1:Command: Run:effect
+attempt lines=5 effect lines=5
+killed (HTTP 200)
+-- control inv_1aV8FDSFirS81Y3wg5GoA2gLFdFTjasuXc
+status=completed completion_result=success
+max retry_count seen=1
+last failure seen={"last_failure":"[500 Internal] force one retry so the run is replayed\nError: force one retry so the run is replayed\n    at Object.control (file://<repro>/serve.mjs:42:22)\n    at async HandlerWrapper.invoke (file://<repro>/node_modules/@restatedev/restate-sdk/dist/types/rpc.js:141:15)\n    at async file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:222:18\n    at async startUserHandler (file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:220:2)\n    at async RestateInvokeResponse.process (file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:185:4)","code":"RT0007","command":""}
+journal: 0:Command: Input, 1:Command: Run:effect, 2:Notification: Run, 3:Command: Output
+attempt lines=2 effect lines=1
+-- shape inv_13DbvhIM3LQ84R8cza5rif2X6wSM3ij8Jd
+status=completed completion_result=success
+max retry_count seen=1
+last failure seen={"last_failure":"[500 Internal] force one retry so the run is replayed\nError: force one retry so the run is replayed\n    at Object.shape (file://<repro>/serve.mjs:77:22)\n    at async HandlerWrapper.invoke (file://<repro>/node_modules/@restatedev/restate-sdk/dist/types/rpc.js:141:15)\n    at async file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:222:18\n    at async startUserHandler (file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:220:2)\n    at async RestateInvokeResponse.process (file://<repro>/node_modules/@restatedev/restate-sdk/dist/endpoint/handlers/generic.js:185:4)","code":"RT0007","command":""}
+journal: 0:Command: Input, 1:Command: Run:effect, 2:Notification: Run, 3:Command: Output
+attempt lines=2 effect lines=1
+
+== shape: what ctx.run returned, per attempt
+observed shape inv_13DbvhIM3LQ84R8cza5rif2X6wSM3ij8Jd n=1 map=Object:{} isMap=false get(a)=no get() | date=string:"2026-01-02T03:04:05.000Z" isDate=false | point=Object:{"x":1,"y":2} isPoint=false sum()=no sum()
+observed shape inv_13DbvhIM3LQ84R8cza5rif2X6wSM3ij8Jd n=2 map=Object:{} isMap=false get(a)=no get() | date=string:"2026-01-02T03:04:05.000Z" isDate=false | point=Object:{"x":1,"y":2} isPoint=false sum()=no sum()
+
+== summary after 15000 ms
+| handler | attempts started | closure runs (effects) | status at end of wait | max retry_count seen | killed |
+|---|---|---|---|---|---|
+| bigint | 5 | 5 | ready | 2 | yes |
+| control | 2 | 1 | completed | 1 | no |
+| shape | 2 | 1 | completed | 1 | no |
+
+== sdk.log lines mentioning BigInt (first 3)
+5: TypeError: Do not know how to serialize a BigInt
+29: TypeError: Do not know how to serialize a BigInt
+37: TypeError: Do not know how to serialize a BigInt
