@@ -9,9 +9,9 @@ and what I saw.
 |---|---|---|
 | [`bun-50400-pipe-under-load/`](bun-50400-pipe-under-load/) | [oven-sh/bun#50400](https://github.com/oven-sh/bun/issues/50400), [Effect-TS/effect#11803](https://github.com/Effect-TS/effect/issues/11803) | Fixed in Bun 1.4.6 canary |
 | [`restate-cancel-before-call-id/`](restate-cancel-before-call-id/) | [restatedev/sdk-shared-core#132](https://github.com/restatedev/sdk-shared-core/issues/132) | Reproduces on SDK 1.18.4, server 1.8.1 |
-| [`restate-run-result-unserializable/`](restate-run-result-unserializable/) | not yet filed | Reproduces on SDK 1.18.4, server 1.8.1 |
-| [`restate-run-result-oversized/`](restate-run-result-oversized/) | not yet filed | Reproduces on SDK 1.18.4, server 1.8.1 |
-| [`restate-docs-kill-and-retention/`](restate-docs-kill-and-retention/) | not yet filed | Reproduces on SDK 1.18.4, server 1.8.1 |
+| [`restate-run-result-unserializable/`](restate-run-result-unserializable/) | [restatedev/sdk-typescript#850](https://github.com/restatedev/sdk-typescript/issues/850) | Reproduces on SDK 1.18.4, server 1.8.1 |
+| [`restate-run-result-oversized/`](restate-run-result-oversized/) | [restatedev/restate#6266](https://github.com/restatedev/restate/issues/6266) | Reproduces on SDK 1.18.4, server 1.8.1 |
+| [`restate-docs-kill-and-retention/`](restate-docs-kill-and-retention/) | [restatedev/docs-restate#459](https://github.com/restatedev/docs-restate/issues/459) | Reproduces on SDK 1.18.4, server 1.8.1 |
 
 This repository was `effect-bun-pipe-repro` until 2026-12-12. Links to the
 old name redirect here.
