@@ -15,13 +15,13 @@ On each attempt, `Parent/run`:
 3. calls `Child/slow` and races the call with the 300 ms sleep;
 4. sleeps 50 ms;
 5. on the first attempt only, throws an error to force a retry, so that
-   Restate replays its journal as it would after a crash.
+   Restate replays the invocation's journal as it would after a crash.
 
 Because of the busy-wait, Restate journals the cancel (at 100 ms;
 `Notification: Signal` in the journal) and the 300 ms sleep's completion
 before the call's invocation id.
 
-## Running it
+## Run five invocations with `./run.sh`
 
 The runs below used Node 26.6.0, which runs the `.ts` files directly. Ports
 8080, 9070 and 9080 must be free.
