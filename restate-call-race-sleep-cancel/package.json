@@ -1,0 +1,9 @@
+{
+  "name": "restate-call-race-sleep-cancel",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@restatedev/restate-sdk": "1.19.0",
+    "@restatedev/restate-server": "1.8.1"
+  }
+}
