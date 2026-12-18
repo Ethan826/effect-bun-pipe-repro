@@ -1,0 +1,3 @@
+[submodule "retrosheet-event-file-errors/fourth-out"]
+	path = retrosheet-event-file-errors/fourth-out
+	url = https://github.com/Ethan826/fourth-out.git

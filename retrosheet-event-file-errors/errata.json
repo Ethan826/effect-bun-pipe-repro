@@ -1,0 +1,415 @@
+[
+ {
+  "game": "MIA202309220",
+  "file": "2023MIA.EVN",
+  "line": 12939,
+  "text": "play,9,1,sancj003,32,BCBSBFFBS,K",
+  "kind": "countFieldDisagreesWithPitches"
+ },
+ {
+  "game": "OAK202304190",
+  "file": "2023OAK.EVA",
+  "line": 1989,
+  "text": "play,4,1,aguij001,32,.BSBBCFBB,W",
+  "kind": "countFieldDisagreesWithPitches"
+ },
+ {
+  "game": "ARI201908200",
+  "file": "2019ARI.EVN",
+  "line": 10210,
+  "text": "play,6,1,ahmen001,20,BB,NP",
+  "kind": "doubleSwitchSplitByPitches"
+ },
+ {
+  "game": "PIT201904220",
+  "file": "2019PIT.EVN",
+  "line": 1657,
+  "text": "play,8,0,dysoj001,20,BB,NP",
+  "kind": "doubleSwitchSplitByPitches"
+ },
+ {
+  "game": "ANA201805030",
+  "file": "2018ANA.EVA",
+  "line": 2856,
+  "text": "play,3,1,kinsi001,42,BCBS*BBF>S,K+CS2(24)/DP",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "CHA201007100",
+  "file": "2010CHA.EVA",
+  "line": 6643,
+  "text": "play,6,1,beckg001,32,CBFFBFBBFFX,7/F78D",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "CHA201708080",
+  "file": "2017CHA.EVA",
+  "line": 7921,
+  "text": "play,4,1,moncy001,32,BSSFBBBFFB,W",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "CHA201807270",
+  "file": "2018CHA.EVA",
+  "line": 7681,
+  "text": "play,8,0,gurrl001,42,BBSBCBFFFFFX,D8/L78S",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "PHI201508240",
+  "file": "2015PHI.EVN",
+  "line": 9299,
+  "text": "play,1,1,hernc005,42,CBFBFBBB,W",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "SDN201209300",
+  "file": "2012SDN.EVN",
+  "line": 12868,
+  "text": "play,4,1,venaw001,42,SBFBBBFX,7/F78D",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "SEA201504210",
+  "file": "2015SEA.EVA",
+  "line": 1175,
+  "text": "play,5,0,sprig001,42,FBSBBBS,K",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "SLN201407230",
+  "file": "2014SLN.EVN",
+  "line": 8162,
+  "text": "play,7,1,jay-j001,42,CBCBBBFC,K",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "TBA201404220",
+  "file": "2014TBA.EVA",
+  "line": 1889,
+  "text": "play,5,1,escoy001,42,BFBBN.CBC,K",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "TBA201505230",
+  "file": "2015TBA.EVA",
+  "line": 3972,
+  "text": "play,6,0,muncm001,41,BCBB.BB,W",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "TEX201106250",
+  "file": "2011TEX.EVA",
+  "line": 5705,
+  "text": "play,2,1,cruzn002,32,SBC*BBBFS,K",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "TEX201905170",
+  "file": "2019TEX.EVA",
+  "line": 3286,
+  "text": "play,8,1,forsl001,41,BBSBBX,8/F8RXD+",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "WAS201405300",
+  "file": "2014WAS.EVN",
+  "line": 4591,
+  "text": "play,6,1,ramow001,42,FBBFBFBB,W",
+  "kind": "pitchAfterPlateAppearanceEnded"
+ },
+ {
+  "game": "ANA201107210",
+  "file": "2011ANA.EVA",
+  "line": 7529,
+  "text": "play,1,0,belta001,12,BC>S.FS,K",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "ANA201407080",
+  "file": "2014ANA.EVA",
+  "line": 7255,
+  "text": "play,8,0,navad001,22,CSBB.FX,S7/L78M.2-H",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "ANA201506270",
+  "file": "2015ANA.EVA",
+  "line": 6085,
+  "text": "play,9,0,ackld001,32,B.CBBFFB,W",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "BAL201007220",
+  "file": "2010BAL.EVA",
+  "line": 7456,
+  "text": "play,7,0,puntn001,31,>B..BBCX,43/G34-.1-2",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "CHA201205150",
+  "file": "2012CHA.EVA",
+  "line": 2898,
+  "text": "play,9,1,riosa002,31,BFBB.B,W",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "HOU201505130",
+  "file": "2015HOU.EVA",
+  "line": 2640,
+  "text": "play,8,0,mcgec001,12,F>C.BS,K",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "KCA201405200",
+  "file": "2014KCA.EVA",
+  "line": 3439,
+  "text": "play,9,0,beckg001,32,B1>B.CFBX,8/F8RXD+",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "KCA201608110",
+  "file": "2016KCA.EVA",
+  "line": 8783,
+  "text": "play,2,1,peres002,32,CFBBBF.H,HP",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "LAN201704190",
+  "file": "2017LAN.EVN",
+  "line": 1504,
+  "text": "play,4,0,cards001,12,BCS.X,53/G56",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "MIN201506090",
+  "file": "2015MIN.EVA",
+  "line": 4642,
+  "text": "play,1,0,morak001,22,BCTB.C,K",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "MIN201707050",
+  "file": "2017MIN.EVA",
+  "line": 7047,
+  "text": "play,6,0,escoy001,22,SB1B>C.S,K",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "NYA201005290",
+  "file": "2010NYA.EVA",
+  "line": 3211,
+  "text": "play,7,0,keara001,11,B1>C.X,S8/L8LS.2-H",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "NYA201105100",
+  "file": "2011NYA.EVA",
+  "line": 2795,
+  "text": "play,3,0,getzc001,12,N.BCFX,S8/F8RS-",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "NYA201308210",
+  "file": "2013NYA.EVA",
+  "line": 9546,
+  "text": "play,2,1,romia002,10,*B.X,7!/SF/F7D+.3-H",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "NYA201504280",
+  "file": "2015NYA.EVA",
+  "line": 1748,
+  "text": "play,3,0,longe001,22,SCB.*BS,K",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "NYA201509050",
+  "file": "2015NYA.EVA",
+  "line": 10302,
+  "text": "play,8,0,river003,22,1CBB.SX,7/F7D+",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "NYN201409260",
+  "file": "2014NYN.EVN",
+  "line": 12195,
+  "text": "play,2,0,villj001,32,1BS.BBSX,63/G56",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "SEA201207240",
+  "file": "2012SEA.EVA",
+  "line": 6640,
+  "text": "play,8,0,granc001,22,FBSFFB.S,K",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "SEA201407100",
+  "file": "2014SEA.EVA",
+  "line": 6926,
+  "text": "play,8,1,ackld001,12,BFC.C,K",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "SFN201305300",
+  "file": "2013SFN.EVN",
+  "line": 4693,
+  "text": "play,3,0,donaj001,32,BBFB>F1.B,W",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "SFN201307240",
+  "file": "2013SFN.EVN",
+  "line": 8391,
+  "text": "play,8,1,franj004,12,SFB.X,53/G56",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "SFN201504180",
+  "file": "2015SFN.EVN",
+  "line": 962,
+  "text": "play,7,1,mcgec001,12,SFB.X,63/G6",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "SFN201606150",
+  "file": "2016SFN.EVN",
+  "line": 5663,
+  "text": "play,1,0,lucrj001,12,B1N.CCX,3/F3DF-",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "SLN201208040",
+  "file": "2012SLN.EVN",
+  "line": 8335,
+  "text": "play,3,0,gomec002,12,1SSBN.X,5/L5",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "TEX201104020",
+  "file": "2011TEX.EVA",
+  "line": 241,
+  "text": "play,3,1,belta001,22,FS*B>B.FX,9/F9M",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "TEX201609210",
+  "file": "2016TEX.EVA",
+  "line": 11785,
+  "text": "play,6,0,perec003,32,.BBBCF.B,W",
+  "kind": "pitchMarkersRewritten"
+ },
+ {
+  "game": "TOR201606120",
+  "file": "2016TOR.EVA",
+  "line": 4904,
+  "text": "play,2,1,saunm001,12,B>T.FX,S9/L89M",
+  "kind": "pitchLettersRewritten"
+ },
+ {
+  "game": "BOS201708250",
+  "file": "2017BOS.EVA",
+  "line": 10051,
+  "text": "sub,younc004,\"Chris Young\",1,7,11",
+  "kind": "reentry"
+ },
+ {
+  "game": "MIL201906050",
+  "file": "2019MIL.EVN",
+  "line": 5231,
+  "text": "play,4,0,alcas001,02,.CSX,K/BF",
+  "kind": "strikeoutOnBuntFoulEndsInPlay"
+ },
+ {
+  "game": "BAL201309120",
+  "file": "2013BAL.EVA",
+  "line": 11218,
+  "text": "play,2,0,stewc001,11,BFS,K",
+  "kind": "strikeoutWithoutThreeStrikes"
+ },
+ {
+  "game": "ANA201107100",
+  "file": "2011ANA.EVA",
+  "line": 7118,
+  "text": "play,3,1,abreb001,21,CBBB,W.1-2",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "ANA201606150",
+  "file": "2016ANA.EVA",
+  "line": 5399,
+  "text": "play,7,1,escoy001,22,CCFFB.B*B,W",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "ARI201007030",
+  "file": "2010ARI.EVN",
+  "line": 5989,
+  "text": "play,2,0,paulx001,22,BCFF1BFF1B,W.1-2",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "ARI202306150",
+  "file": "2023ARI.EVN",
+  "line": 6120,
+  "text": "play,7,1,perdg001,22,C1>C.FBBB,W",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "CIN201505310",
+  "file": "2015CIN.EVN",
+  "line": 3825,
+  "text": "play,7,1,vottj001,22,.CB1SFBB,W.1-2",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "COL201406120",
+  "file": "2014COL.EVN",
+  "line": 5532,
+  "text": "play,7,0,lastt001,22,SBBS+1FB,W.1-2",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "HOU201605060",
+  "file": "2016HOU.EVA",
+  "line": 2365,
+  "text": "play,7,1,altuj001,22,SCFBBB,W",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "KCA201010030",
+  "file": "2010KCA.EVA",
+  "line": 12440,
+  "text": "play,2,0,brigr001,22,CSBB>F>B,W.1-2",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "KCA201104210",
+  "file": "2011KCA.EVA",
+  "line": 2187,
+  "text": "play,5,0,cabra002,21,CB*BB,W.2-3;1-2",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "KCA201305110",
+  "file": "2013KCA.EVA",
+  "line": 2455,
+  "text": "play,5,1,cainl001,22,111CF1FBB>F*B,W.1-2",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "MIA201208310",
+  "file": "2012MIA.EVN",
+  "line": 9667,
+  "text": "play,5,0,baxtm001,22,CFFBBFB,W",
+  "kind": "walkWithoutFourBalls"
+ },
+ {
+  "game": "SEA201107020",
+  "file": "2011SEA.EVA",
+  "line": 6796,
+  "text": "play,5,0,maybc001,22,CSFBFBB,W",
+  "kind": "walkWithoutFourBalls"
+ }
+]

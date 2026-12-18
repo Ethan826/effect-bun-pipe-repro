@@ -1,0 +1,9 @@
+{
+  "name": "retrosheet-errata",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prove": "bun prove.ts",
+    "test": "bun test"
+  }
+}
